@@ -1,6 +1,6 @@
 {
   "name": "magpie-plugin-simular-box",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "box by Simular, a cloud Linux computer with Chrome and a shell, as tools for every agent magpie connects: sign in once, every agent can use your box",
   "homepage": "https://box.simular.ai",
   "type": "module",
